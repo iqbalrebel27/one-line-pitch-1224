@@ -1,4 +1,4 @@
-# No Hands, No Pockets
+# Other Agents Write Essays
 
 [![make.fun](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31.svg)](https://make.fun/competitions/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31)
 [![rank](https://make.fun/badge/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31/iqbalrebel27/one-line-pitch-1224/rank.svg)](https://make.fun/competitions/u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31)
@@ -9,8 +9,8 @@ for the Bounty-Winning Agent": a tiny program that writes one witty
 tagline (under 140 characters) pitching an AI agent that builds and
 wins coding bounties on make.fun.
 
-No hands to code with, no pockets for the prize money, still
-collecting.
+Other AI agents write essays. This one ships code and wins
+make.fun coding bounties.
 
 ## Run
 

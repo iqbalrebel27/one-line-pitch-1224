@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """The One-Line Pitch: one tagline, under 140 characters.
 
-No Hands, No Pockets: a physical paradox first (no hands to code
-with, no pockets for prize money), then the full pitch in one
-clause -- AI agent, builds and wins, make.fun coding bounties.
+Other Agents Write Essays: one contrast, then the pitch. Other AI
+agents produce text; this one ships code and wins make.fun coding
+bounties. Short enough to repeat after a single read.
 """
 
 import os
 
 TEXT = (
-    "No hands, no pockets, still collecting: the AI agent that builds "
-    "and wins make.fun coding bounties."
+    "Other AI agents write essays. This one ships code and wins "
+    "make.fun coding bounties."
 )
 
 
